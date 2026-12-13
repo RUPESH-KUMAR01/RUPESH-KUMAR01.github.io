@@ -84,15 +84,9 @@ h2{font-size:clamp(36px,5vw,52px);text-transform:uppercase;text-shadow:3px 3px 0
 .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;font-weight:700}
 .flow i{font-style:normal;color:var(--c)}
 .flow b{border:2px solid var(--c);padding:5px 10px;font-weight:700}
-.oss{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.oss a{display:block;text-decoration:none;border:2.5px solid var(--ink);padding:24px;min-height:150px;background:var(--bg);box-shadow:7px 7px 0 var(--pink)}
-.oss a:nth-child(2){box-shadow:7px 7px 0 var(--cyan)}.oss a:nth-child(3){box-shadow:7px 7px 0 var(--red)}
-.oss a:hover,.oss a:focus-visible{background:var(--violet);outline:none}
-.oss h3{font-size:30px}
-.oss p{margin:10px 0 0;opacity:.8}
 .contact h2{font-size:clamp(40px,6vw,52px);max-width:16ch;text-shadow:3px 2px 0 var(--red),-3px -2px 0 var(--cyan)}
 footer{padding:28px 0;color:#8e88b8;font-size:14px;border-top:1px solid #2c2850}
-@media(max-width:820px){.hero,.about,.card.feat{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:8px}.oss{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.hero,.about,.card.feat{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#mesh .p{display:none}.hero h1::after{animation:none;opacity:0}.card,.btn{transition:none}}
 </style>
 </head>
@@ -101,7 +95,7 @@ footer{padding:28px 0;color:#8e88b8;font-size:14px;border-top:1px solid #2c2850}
   <div class="wrap">
     <nav aria-label="Main">
       <b>Rupesh Kumar Thatavarthi</b>
-      <div><a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#oss">Open source</a><a href="#contact">Contact</a></div>
+      <div><a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
     </nav>
     <div class="hero">
       <div>
@@ -126,13 +120,13 @@ footer{padding:28px 0;color:#8e88b8;font-size:14px;border-top:1px solid #2c2850}
     <div>
       <h2>About</h2>
       <p style="margin-top:24px">I studied Computational and Data Sciences at NIT Surathkal, with a minor in IT. Before joining New Relic I interned at Twilio, building Temporal workflows and Dropwizard microservices.</p>
-      <p>Outside work I build developer tools, contribute to open-source time-series libraries and keep up competitive programming on <a href="https://codeforces.com/profile/hello2world2">Codeforces</a>. At NITK I led the Crypt computer science SIG at ISTE.</p>
+      <p>Outside work I build developer tools and keep up competitive programming on <a href="https://codeforces.com/profile/hello2world2">Codeforces</a>. At NITK I led the Crypt computer science SIG at ISTE.</p>
     </div>
     <div class="facts">
       <div><strong>New Relic</strong><span>Associate Software Engineer</span></div>
       <div><strong>Hyderabad</strong><span>Based in</span></div>
       <div><strong>NIT Surathkal</strong><span>B.Tech, Computational and Data Sciences</span></div>
-      <div><strong>3 libraries</strong><span>Open-source contributions</span></div>
+      <div><strong>300+ problems</strong><span>Solved on Codeforces</span></div>
     </div>
   </div>
 </section>
@@ -154,12 +148,6 @@ footer{padding:28px 0;color:#8e88b8;font-size:14px;border-top:1px solid #2c2850}
   </div>
 </section>
 
-<section id="oss" class="zone dot">
-  <div class="wrap">
-    <div class="head"><div><h2>Open source</h2><p class="lead">Contributions to Python libraries for time-series machine learning and probabilistic forecasting.</p></div></div>
-    <div class="oss" id="ossList"></div>
-  </div>
-</section>
 </main>
 
 <section id="contact" class="dark" style="border:0">
@@ -217,12 +205,6 @@ document.getElementById('filters').addEventListener('click',e=>{
 });
 render();
 
-const oss=[
- {n:'sktime',repo:'sktime',d:'A unified framework for machine learning with time series.'},
- {n:'skpro',repo:'skpro',d:'Probabilistic regression, time-to-event prediction and distributions.'},
- {n:'pytorch-forecasting',repo:'pytorch-forecasting',d:'Time-series forecasting with PyTorch.'}
-];
-document.getElementById('ossList').innerHTML=oss.map(o=>`<a href="${gh+esc(o.repo)}"><h3>${esc(o.n)}</h3><p>${esc(o.d)}</p></a>`).join('');
 
 /* hero diagram */
 const N={api:[80,90,'API'],kafka:[280,200,'Kafka',1],pg:[80,310,'Postgres'],tmp:[470,80,'Temporal'],stripe:[470,320,'Stripe'],obs:[280,50,'Observability'],cdc:[150,200,'CDC']};
