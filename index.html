@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rupesh Kumar Thatavarthi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a1f;--ink:#f4f1ff;--soft:#b9b3d6;--line:#2c2850;--zone:#141235;--red:#e8202f;--pink:#ff4fa3;--cyan:#2de2ff;--violet:#7a2cff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+a{color:inherit}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.dot{background-image:radial-gradient(rgba(255,255,255,.09) 1.2px,transparent 1.4px);background-size:9px 9px}
+.dark{position:relative;background:linear-gradient(160deg,#120a3a 0%,#0b0a1f 45%,#2a0716 100%);color:#fff;isolation:isolate}
+header.dark::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(255,79,163,.22) 1.4px,transparent 1.6px);background-size:10px 10px;-webkit-mask:linear-gradient(110deg,transparent 35%,#000 75%);mask:linear-gradient(110deg,transparent 35%,#000 75%)}
+header.dark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,var(--red),var(--pink),var(--violet),var(--cyan))}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;flex-wrap:wrap}
+nav b{font:400 24px Anton,sans-serif;letter-spacing:.02em;text-shadow:2px 0 var(--red),-2px 0 var(--cyan)}
+nav div{display:flex;gap:4px;flex-wrap:wrap}
+nav div a{text-decoration:none;padding:10px 12px;border-radius:4px;font-size:15px;font-weight:600;color:#d6d0f5}
+nav div a:hover,nav div a:focus-visible{color:#fff;background:var(--red);outline:none;transform:skewX(-8deg)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(24px,5vw,64px) 0 clamp(48px,6vw,88px)}
+.hero h1{position:relative;font-size:clamp(46px,7vw,52px);text-transform:uppercase;color:#fff;text-shadow:3px 2px 0 var(--red),-3px -2px 0 var(--cyan)}
+.hero h1::after{content:attr(data-t);position:absolute;left:0;top:0;color:var(--pink);clip-path:inset(42% 0 40% 0);transform:translateX(6px);animation:gl 3.2s steps(1) infinite;text-shadow:none}
+@keyframes gl{0%,86%{opacity:0}87%{opacity:1;transform:translateX(8px)}91%{transform:translateX(-6px);clip-path:inset(20% 0 64% 0)}95%,100%{opacity:0}}
+.hero .role{display:inline-block;font:800 clamp(18px,2.4vw,24px)/1.2 Inter,sans-serif;margin:20px 0 0;background:var(--red);color:#fff;padding:6px 14px;transform:skewX(-8deg);box-shadow:5px 5px 0 var(--cyan)}
+.hero p{color:#cfc9ee;max-width:46ch;margin:20px 0 0}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2.5px solid #fff;text-decoration:none;font-weight:800;background:transparent;transform:skewX(-8deg);transition:transform .15s}
+.btn.solid{background:var(--pink);border-color:var(--pink);color:#0b0a1f;box-shadow:5px 5px 0 var(--violet)}
+.btn:hover,.btn:focus-visible{outline:none;transform:skewX(-8deg) translate(-2px,-2px);box-shadow:7px 7px 0 var(--cyan)}
+#mesh{width:100%;height:auto;display:block;filter:drop-shadow(0 0 18px rgba(122,44,255,.35))}
+#mesh .e{stroke:var(--cyan);stroke-opacity:.45;stroke-width:1.4;fill:none;stroke-dasharray:6 5}
+#mesh .e:nth-of-type(3n){stroke:var(--pink)}
+#mesh .n rect{fill:#0b0a1f;stroke:#fff;stroke-width:2}
+#mesh .n.k rect{fill:var(--red);stroke:#fff}
+#mesh .n text{fill:#fff;font:800 13px Inter,sans-serif}
+#mesh .p{fill:var(--pink)}
+#mesh circle.p:nth-of-type(2n){fill:var(--cyan)}
+#mesh .cap{fill:#9d96c8;font:600 12px Inter,sans-serif}
+section{padding:clamp(52px,7vw,100px) 0;border-top:1px solid var(--line)}
+section.zone{background-color:var(--zone);border-top:0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+h2{font-size:clamp(36px,5vw,52px);text-transform:uppercase;text-shadow:3px 3px 0 var(--red)}
+.lead{color:var(--soft);max-width:60ch;margin:12px 0 0}
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px}
+.about p{margin:0 0 14px;max-width:62ch;font-size:17px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-self:start}
+.facts div{background:var(--zone);padding:18px;border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--violet)}
+.facts div:nth-child(2){box-shadow:6px 6px 0 var(--red)}.facts div:nth-child(3){box-shadow:6px 6px 0 var(--cyan)}.facts div:nth-child(4){box-shadow:6px 6px 0 var(--pink)}
+.facts strong{display:block;font:400 26px/1.1 Anton,sans-serif;letter-spacing:.01em}
+.facts span{color:var(--soft);font-size:14px}
+.job{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:24px;padding:26px 0;border-top:1px solid var(--line)}
+.job:first-child{border-top:3px solid var(--red)}
+.job h3{font-size:30px}
+.job .where{color:var(--soft);font-size:15px;margin-top:6px}
+.job .what{font-weight:800}
+.job ul{margin:8px 0 0;padding-left:18px;color:var(--soft)}
+.now{display:inline-block;background:var(--cyan);color:#0b0a1f;font-size:13px;font-weight:800;padding:2px 10px;margin-top:10px;transform:skewX(-8deg)}
+.filters{display:flex;gap:10px;flex-wrap:wrap}
+.filters button{font:700 15px Inter,sans-serif;min-height:44px;padding:0 18px;border:2.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transform:skewX(-8deg)}
+.filters button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff;box-shadow:4px 4px 0 var(--cyan)}
+.filters button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.card{background:var(--zone);padding:24px;display:flex;flex-direction:column;gap:10px;border:2.5px solid var(--ink);box-shadow:7px 7px 0 var(--c,var(--violet));transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 var(--c,var(--violet))}
+.card:nth-child(4n+1){--c:var(--cyan)}.card:nth-child(4n+2){--c:var(--pink)}.card:nth-child(4n+3){--c:var(--red)}
+.card.feat{grid-column:1/-1;background-color:var(--red);background-image:radial-gradient(rgba(11,10,31,.28) 1.6px,transparent 1.8px);background-size:10px 10px;color:#fff;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding:32px;--c:var(--cyan)}
+.card.feat .desc{color:#fff}
+.card.feat .flow b{border-color:#fff}.card.feat .flow i{color:#fff}
+.card.feat .tags span{border-color:#fff;background:rgba(11,10,31,.35)}
+.card h3{font-size:28px;text-transform:uppercase}
+.card.feat h3{font-size:clamp(40px,5vw,52px);text-shadow:3px 3px 0 #0b0a1f}
+.desc{color:var(--soft);margin:0}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;border:1.5px solid var(--line);padding:2px 10px}
+.card a.go{font-weight:800;text-decoration:none;border-bottom:2.5px solid var(--c,currentColor);align-self:start}
+.card.feat a.go{border-color:#fff}
+.card a.go:hover{opacity:.75}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;font-weight:700}
+.flow i{font-style:normal;color:var(--c)}
+.flow b{border:2px solid var(--c);padding:5px 10px;font-weight:700}
+.oss{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.oss a{display:block;text-decoration:none;border:2.5px solid var(--ink);padding:24px;min-height:150px;background:var(--bg);box-shadow:7px 7px 0 var(--pink)}
+.oss a:nth-child(2){box-shadow:7px 7px 0 var(--cyan)}.oss a:nth-child(3){box-shadow:7px 7px 0 var(--red)}
+.oss a:hover,.oss a:focus-visible{background:var(--violet);outline:none}
+.oss h3{font-size:30px}
+.oss p{margin:10px 0 0;opacity:.8}
+.contact h2{font-size:clamp(40px,6vw,52px);max-width:16ch;text-shadow:3px 2px 0 var(--red),-3px -2px 0 var(--cyan)}
+footer{padding:28px 0;color:#8e88b8;font-size:14px;border-top:1px solid #2c2850}
+@media(max-width:820px){.hero,.about,.card.feat{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:8px}.oss{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#mesh .p{display:none}.hero h1::after{animation:none;opacity:0}.card,.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="dark">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <b>Rupesh Kumar Thatavarthi</b>
+      <div><a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#oss">Open source</a><a href="#contact">Contact</a></div>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1 data-t="Rupesh Kumar Thatavarthi">Rupesh Kumar Thatavarthi</h1>
+        <p class="role">Backend and distributed systems engineer.</p>
+        <p>Associate Software Engineer at New Relic in Hyderabad. I like systems that move data reliably between services: event streams, workflows, change data capture and the APIs around them.</p>
+        <div class="cta">
+          <a class="btn solid" href="#projects">See projects</a>
+          <a class="btn" href="https://github.com/RUPESH-KUMAR01">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/rupesh-kumar-thatavarthi-779087272">LinkedIn</a>
+        </div>
+      </div>
+      <svg id="mesh" viewBox="0 0 560 400" role="img" aria-label="Diagram of services passing messages: an API, Kafka, Postgres with change data capture, a Temporal worker, Stripe and an observability service, with packets moving between them"></svg>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p style="margin-top:24px">I studied Computational and Data Sciences at NIT Surathkal, with a minor in IT. Before joining New Relic I interned at Twilio, building Temporal workflows and Dropwizard microservices.</p>
+      <p>Outside work I build developer tools, contribute to open-source time-series libraries and keep up competitive programming. At NITK I led the Crypt computer science SIG at ISTE.</p>
+    </div>
+    <div class="facts">
+      <div><strong>New Relic</strong><span>Associate Software Engineer</span></div>
+      <div><strong>Hyderabad</strong><span>Based in</span></div>
+      <div><strong>NIT Surathkal</strong><span>B.Tech, Computational and Data Sciences</span></div>
+      <div><strong>3 libraries</strong><span>Open-source contributions</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="zone dot">
+  <div class="wrap">
+    <div class="head"><h2>Work</h2></div>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Projects</h2><p class="lead">Things I've built, mostly backend, some AI and a few tools I use every day.</p></div>
+      <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="oss" class="zone dot">
+  <div class="wrap">
+    <div class="head"><div><h2>Open source</h2><p class="lead">Contributions to Python libraries for time-series machine learning and probabilistic forecasting.</p></div></div>
+    <div class="oss" id="ossList"></div>
+  </div>
+</section>
+</main>
+
+<section id="contact" class="dark" style="border:0">
+  <div class="wrap contact">
+    <h2>Get in touch</h2>
+    <p class="lead" style="color:#cfc9ee">See what I'm building on GitHub, or reach me on LinkedIn.</p>
+    <div class="cta"><a class="btn solid" href="https://github.com/RUPESH-KUMAR01">GitHub</a><a class="btn" href="https://www.linkedin.com/in/rupesh-kumar-thatavarthi-779087272">LinkedIn</a></div>
+  </div>
+  <footer><div class="wrap">© 2026 Rupesh Kumar Thatavarthi</div></footer>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gh='https://github.com/RUPESH-KUMAR01/';
+
+const jobs=[
+ {co:'New Relic',where:'Hyderabad',what:'Associate Software Engineer',when:'Since August 2026',now:true,pts:[]},
+ {co:'Twilio',where:'Bangalore',what:'Software Engineer Intern',pts:['Built Temporal workflows for long-running, fault-tolerant processes.','Worked on Dropwizard microservices.']}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div><h3>${esc(j.co)}</h3><div class="where">${esc(j.where)}${j.when?' · '+esc(j.when):''}</div>${j.now?'<span class="now">Current</span>':''}</div><div><div class="what">${esc(j.what)}</div>${j.pts.length?`<ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}</div></div>`).join('');
+
+const projects=[
+ {n:'EMS',repo:'ems',area:'Backend',feat:true,d:'A backend for running events end to end: JWT login with email and SMS OTP, role-based access, events that move from draft to published to completed, teams with invites and join requests, and paid registration through Razorpay with webhooks. Optimistic locking stops concurrent joins from overfilling a team, every request carries a traced request ID, and Prometheus and Grafana watch it all.',t:['Java','Dropwizard','PostgreSQL','Razorpay','Grafana'],flow:['Draft','Published','Completed']},
+ {n:'Sherlog',repo:'sherlog',area:'AI',d:'Every New Relic issue gets its own investigation dashboard, designed by Claude as you watch. It picks the charts and NRQL queries for each problem, explains the likely cause with its evidence, and traces errors across services through their logs. Every chart shows its query, so nothing rests on the AI\'s word. Built with OpenUI for the Burn The Chat hackathon.',t:['TypeScript','Claude','OpenUI','NRQL']},
+ {n:'Two-way DB sync',repo:'two-way-DB-sync',area:'Backend',d:'Keeps a customer catalog and Stripe in step both ways within seconds. Debezium captures Postgres changes into Kafka, a worker pushes them to Stripe, and Stripe webhooks write changes back. Mapping tables make every event idempotent, and new integrations plug into the same pipeline.',t:['Python','FastAPI','Kafka','Debezium','PostgreSQL'],flow:['Postgres','Debezium','Kafka','Stripe']},
+ {n:'Devlog',repo:'Devlog',area:'Tools',d:'Turns every git commit into a markdown learning log. A post-commit hook sends the diff to a local Ollama model, or to Groq when a key is set, and writes what changed, why, the concepts used and what to do next. A per-file mode handles large diffs.',t:['Python','Git hooks','Ollama','Groq'],flow:['commit','diff','LLM','markdown']},
+ {n:'Endpoint Flow Visualizer',area:'Tools',d:'Static analysis for Dropwizard services: parses Java with JavaParser and SymbolSolver and draws the execution flow behind each REST endpoint. In progress.',t:['Java','JavaParser']},
+ {n:'AlgoArena',repo:'AlgoArena',area:'Backend',d:'Shared coding rooms for interviews. Everyone in a room edits the same code live, with CRDTs merging concurrent edits, chats alongside it, and runs it in JavaScript, Python, Java or C++ through the Piston execution API. JWT login, with rooms kept in MongoDB.',t:['React','Node.js','CRDTs','Socket.IO','MongoDB']},
+ {n:'CredFlow',repo:'CredFlow',area:'Backend',d:'A digital wallet for peer-to-peer transfers and bank top-ups, with a separate service that takes the bank\'s webhook callbacks. A Turborepo monorepo with shared UI and database packages.',t:['TypeScript','Next.js','NextAuth','Prisma','Turborepo']},
+ {n:'Knowledge Centre',repo:'knowledge-centre',area:'Tools',d:'A local home for the HTML docs you ask AI to make, filed by project, searchable and opened in a sandbox. Each project gets a Start button that brings up its servers, and closing the tab shuts them down. Plain Python with no dependencies, plus Claude Code skills that write and file docs for you.',t:['Python','Claude Code']},
+ {n:'Parallel RSA',repo:'RSA_parallel',area:'Backend',d:'RSA encryption written three ways, serial, OpenMP threads and MPI processes, to measure how much parallelising modular exponentiation speeds it up.',t:['C++','OpenMP','MPI']},
+ {n:'SR-GAN',repo:'SR_GAN',area:'AI',d:'Super-resolution after Ledig et al.: a residual generator with PixelShuffle upsampling, trained against a discriminator with adversarial and VGG perceptual loss on about 67,000 images to rebuild high-resolution images from low-resolution ones.',t:['PyTorch','GANs']},
+ {n:'Blogify',repo:'Blogify',area:'Web',d:'A full-stack blogging platform for writing, publishing and reading posts. The backend runs serverless on Cloudflare Workers with Prisma connection pooling to Postgres, and Zod schemas shared with the React frontend keep both sides type-safe.',t:['TypeScript','Cloudflare Workers','Prisma','React']}
+];
+const areas=['All','Backend','AI','Tools','Web'];
+let cur='All';
+try{const s=localStorage.getItem('pf-area');if(areas.includes(s))cur=s}catch(e){}
+
+const card=p=>{
+ const link=p.repo?`<a class="go" href="${gh+esc(p.repo)}">View on GitHub</a>`:'';
+ const flow=p.flow?`<div class="flow">${p.flow.map(esc).map(x=>`<b>${x}</b>`).join('<i>→</i>')}</div>`:'';
+ const tags=`<div class="tags">${p.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;
+ if(p.feat) return `<article class="card feat"><div><h3>${esc(p.n)}</h3><p class="desc" style="margin-top:14px">${esc(p.d)}</p></div><div style="display:flex;flex-direction:column;gap:16px">${flow}${tags}${link}</div></article>`;
+ return `<article class="card"><h3>${esc(p.n)}</h3><p class="desc">${esc(p.d)}</p>${flow}${tags}${link}</article>`;
+};
+const render=()=>{
+ document.getElementById('filters').innerHTML=areas.map(a=>`<button type="button" data-a="${a}" aria-pressed="${a===cur}">${a}</button>`).join('');
+ document.getElementById('grid').innerHTML=projects.filter(p=>cur==='All'||p.area===cur).map(card).join('');
+};
+document.getElementById('filters').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ cur=b.dataset.a;try{localStorage.setItem('pf-area',cur)}catch(e){}
+ render();document.querySelector(`#filters [data-a="${cur}"]`).focus();
+});
+render();
+
+const oss=[
+ {n:'sktime',repo:'sktime',d:'A unified framework for machine learning with time series.'},
+ {n:'skpro',repo:'skpro',d:'Probabilistic regression, time-to-event prediction and distributions.'},
+ {n:'pytorch-forecasting',repo:'pytorch-forecasting',d:'Time-series forecasting with PyTorch.'}
+];
+document.getElementById('ossList').innerHTML=oss.map(o=>`<a href="${gh+esc(o.repo)}"><h3>${esc(o.n)}</h3><p>${esc(o.d)}</p></a>`).join('');
+
+/* hero diagram */
+const N={api:[80,90,'API'],kafka:[280,200,'Kafka',1],pg:[80,310,'Postgres'],tmp:[470,80,'Temporal'],stripe:[470,320,'Stripe'],obs:[280,50,'Observability'],cdc:[150,200,'CDC']};
+const E=[['pg','cdc'],['cdc','kafka'],['api','kafka'],['kafka','tmp'],['kafka','stripe'],['stripe','api'],['tmp','obs'],['api','obs'],['kafka','obs'],['api','pg']];
+const svg=document.getElementById('mesh');
+let h='';
+E.forEach(([a,b],i)=>{const[x1,y1]=N[a],[x2,y2]=N[b];const mx=(x1+x2)/2+(i%2?18:-18),my=(y1+y2)/2+(i%2?-14:14);h+=`<path id="e${i}" class="e" d="M${x1} ${y1} Q${mx} ${my} ${x2} ${y2}"/>`;});
+E.forEach((_,i)=>{const dur=(2.4+(i*0.37)%2).toFixed(2);h+=`<circle class="p" r="3.5"><animateMotion dur="${dur}s" repeatCount="indefinite" begin="${(i*0.31).toFixed(2)}s"><mpath href="#e${i}"/></animateMotion></circle>`;});
+Object.values(N).forEach(([x,y,l,k])=>{const w=l.length*8+28;h+=`<g class="n${k?' k':''}"><rect x="${x-w/2}" y="${y-18}" width="${w}" height="36" rx="18"/><text x="${x}" y="${y+4.5}" text-anchor="middle">${l}</text></g>`;});
+h+=`<text class="cap" x="280" y="392" text-anchor="middle">events in, state out, everything observed</text>`;
+svg.innerHTML=h;
+}
+</script>
+</body>
+</html>
