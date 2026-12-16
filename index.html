@@ -142,7 +142,7 @@ footer{padding:28px 0;color:#8e88b8;font-size:14px;border-top:1px solid #2c2850}
 <section id="projects">
   <div class="wrap">
     <div class="head">
-      <div><h2>Projects</h2><p class="lead">Things I've built, mostly backend, some AI and a few tools I use every day.</p></div>
+      <div><h2>Projects</h2><p class="lead">Things I've built, mostly backend, some AI, a few tools I use every day and a browser game.</p></div>
       <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
     </div>
     <div class="grid" id="grid"></div>
@@ -173,6 +173,7 @@ document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div><h3
 
 const projects=[
  {n:'EMS',repo:'ems',area:'Backend',feat:true,d:'A backend for running events end to end: JWT login with email and SMS OTP, role-based access, events that move from draft to published to completed, teams with invites and join requests, and paid registration through Razorpay with webhooks. Optimistic locking stops concurrent joins from overfilling a team, every request carries a traced request ID, and Prometheus and Grafana watch it all.',t:['Java','Dropwizard','PostgreSQL','Razorpay','Grafana'],flow:['Draft','Published','Completed']},
+ {n:'Thirteen Seals',repo:'thirteen-seals',area:'Games',d:'A 3D action-adventure for the browser, made for OpenGame Game Jam #1 and live on OpenGame. Explore one island, fight monsters with thrown aura blades and win a seal at each of thirteen shrines, from a full game of chess against a 3-ply alpha-beta engine in a Web Worker to rhythm, maze and blackjack trials. Instanced scenery and distance-swapped models hold 60 fps on an Intel laptop iGPU.',t:['Three.js','Vite','JavaScript','Web Workers']},
  {n:'Sherlog',repo:'sherlog',area:'AI',d:'Every New Relic issue gets its own investigation dashboard, designed by Claude as you watch. It picks the charts and NRQL queries for each problem, explains the likely cause with its evidence, and traces errors across services through their logs. Every chart shows its query, so nothing rests on the AI\'s word. Built with OpenUI for the Burn The Chat hackathon.',t:['TypeScript','Claude','OpenUI','NRQL']},
  {n:'Two-way DB sync',repo:'two-way-DB-sync',area:'Backend',d:'Keeps a customer catalog and Stripe in step both ways within seconds. Debezium captures Postgres changes into Kafka, a worker pushes them to Stripe, and Stripe webhooks write changes back. Mapping tables make every event idempotent, and new integrations plug into the same pipeline.',t:['Python','FastAPI','Kafka','Debezium','PostgreSQL'],flow:['Postgres','Debezium','Kafka','Stripe']},
  {n:'Devlog',repo:'Devlog',area:'Tools',d:'Turns every git commit into a markdown learning log. A post-commit hook sends the diff to a local Ollama model, or to Groq when a key is set, and writes what changed, why, the concepts used and what to do next. A per-file mode handles large diffs.',t:['Python','Git hooks','Ollama','Groq'],flow:['commit','diff','LLM','markdown']},
@@ -184,7 +185,7 @@ const projects=[
  {n:'SR-GAN',repo:'SR_GAN',area:'AI',d:'Super-resolution after Ledig et al.: a residual generator with PixelShuffle upsampling, trained against a discriminator with adversarial and VGG perceptual loss on about 67,000 images to rebuild high-resolution images from low-resolution ones.',t:['PyTorch','GANs']},
  {n:'Blogify',repo:'Blogify',area:'Web',d:'A full-stack blogging platform for writing, publishing and reading posts. The backend runs serverless on Cloudflare Workers with Prisma connection pooling to Postgres, and Zod schemas shared with the React frontend keep both sides type-safe.',t:['TypeScript','Cloudflare Workers','Prisma','React']}
 ];
-const areas=['All','Backend','AI','Tools','Web'];
+const areas=['All','Backend','AI','Tools','Web','Games'];
 let cur='All';
 try{const s=localStorage.getItem('pf-area');if(areas.includes(s))cur=s}catch(e){}
 
